@@ -24,6 +24,9 @@ https://github.com/suhina-daw/suhina-daw
 Adobe Audition Clone:
 https://github.com/geekcastradio/altered-audio-editor
 
+Adobe Audition Clone:
+https://github.com/AudiFormer/AudiForm2
+
 Cubase Clone:
 https://github.com/gggff123/studio-clone-daw
 
