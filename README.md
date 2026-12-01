@@ -9,6 +9,9 @@ https://github.com/ItsAlphaNeon/Lemon-Studio
 FL Studio Clone C++:
 https://github.com/Ka1-S/LYNX-SHARE
 
+FL Studio Clone C++:
+https://github.com/lolitemaultes/Gridline
+
 Avid Pro Tools Clone:
 https://github.com/storytold/soundcraft
 
