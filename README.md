@@ -6,6 +6,9 @@ https://github.com/fabox-os/Pro-Wave
 FL Studio Clone Rust:
 https://github.com/ItsAlphaNeon/Lemon-Studio
 
+FL Studio Clone Rust:
+https://github.com/storytold/loopcraft
+
 FL Studio Clone C++:
 https://github.com/Ka1-S/LYNX-SHARE
 
